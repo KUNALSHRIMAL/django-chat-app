@@ -1,1 +1,1 @@
-# django-chat-app
+# chat-app
